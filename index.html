@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Сайт временно недоступен</title>
+<style>
+  :root {
+    --bg: #f3f1ec;
+    --text: #1d2430;
+    --muted: #5b6573;
+    --line: #c9c4b8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1f27;
+      --text: #eceae4;
+      --muted: #9aa3b0;
+      --line: #384050;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  main {
+    max-width: 34rem;
+    border-left: 3px solid var(--line);
+    padding-left: 1.5rem;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    margin: 0 0 1rem;
+    font-weight: 700;
+  }
+  p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 0.8rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Сайт временно недоступен</h1>
+  <p>Мы проводим плановую проверку: сейчас работаем без сайта.</p>
+  <p>Если вам что-то срочно нужно, обратитесь к вашему руководителю.</p>
+  <p>Скоро всё вернётся в обычном режиме.</p>
+</main>
+</body>
+</html>
